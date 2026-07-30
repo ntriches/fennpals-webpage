@@ -1,0 +1,32 @@
+{
+    "id": "A43C0F6D",
+    "path": "~/github_outreach/fennpals-webpage/agenda.qmd",
+    "project_path": "agenda.qmd",
+    "type": "quarto_markdown",
+    "hash": "1530360332",
+    "contents": "",
+    "dirty": false,
+    "created": 1785152378596.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "0",
+        "rmdVisualCollapsedChunks": "",
+        "cursorPosition": "0,0",
+        "scrollLine": "0",
+        "rmdVisualModeLocation": "1705:1080"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1785165472,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1785165472317,
+    "read_only": false,
+    "read_only_alternatives": []
+}

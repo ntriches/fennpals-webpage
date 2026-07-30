@@ -1,0 +1,21 @@
+project:
+  type: website
+
+website:
+  title: "Fennpals Workshop 2026"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: agenda.qmd
+        text: Agenda
+      - href: contact.qmd
+        text: Contact
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
