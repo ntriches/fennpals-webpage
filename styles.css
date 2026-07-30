@@ -1,0 +1,11 @@
+/* css styles */
+
+/* This changes the color of the top navigation bar */
+.navbar {
+  background-color: #2d5a27 !important;
+}
+
+/* This changes the color of the text/links in the top bar to white */
+.navbar-brand, .nav-link {
+  color: white !important;
+}
